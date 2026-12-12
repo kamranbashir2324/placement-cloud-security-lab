@@ -1,0 +1,38 @@
+[
+    {
+        "event_type": "login_success",
+        "username": "test_user",
+        "source_ip": "192.0.2.10",
+        "severity": "low",
+        "status": "success",
+        "message": "User logged in successfully",
+        "timestamp": "2026-12-12T18:34:38.757236+00:00"
+    },
+    {
+        "event_type": "login_failure",
+        "username": "test_user",
+        "source_ip": "198.51.100.20",
+        "severity": "medium",
+        "status": "failed",
+        "message": "Invalid login credentials",
+        "timestamp": "2026-12-12T18:34:38.757286+00:00"
+    },
+    {
+        "event_type": "repeated_login_failures",
+        "username": "admin_test",
+        "source_ip": "203.0.113.15",
+        "severity": "high",
+        "status": "blocked",
+        "message": "Multiple failed login attempts detected",
+        "timestamp": "2026-12-12T18:34:38.757290+00:00"
+    },
+    {
+        "event_type": "idor_probe",
+        "username": "test_user",
+        "source_ip": "192.0.2.25",
+        "severity": "high",
+        "status": "denied",
+        "message": "Unauthorized access to another user's resource",
+        "timestamp": "2026-12-12T18:34:38.757293+00:00"
+    }
+]
