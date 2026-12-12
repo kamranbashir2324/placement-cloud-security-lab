@@ -1,0 +1,23 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secret files
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Log files
+*.log
+
+# IDE files
+.vscode/
+.idea/
